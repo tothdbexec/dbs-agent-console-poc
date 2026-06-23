@@ -62,11 +62,11 @@ function App() {
         <button className="icon-button mobile-menu" type="button" onClick={() => setMobileOpen(true)} aria-label="Ouvrir le menu">
           <Menu size={20} />
         </button>
-        <div className="brand" aria-label="DBS console agents">
-          <div className="brand-mark">D</div>
+        <div className="brand" aria-label="NOD console opérateur DBS">
+          <div className="brand-mark">N</div>
           <div>
-            <strong>Console Agents</strong>
-            <span>DBS placeholder</span>
+            <strong>NOD</strong>
+            <span>DBS operator console</span>
           </div>
         </div>
         <div className="topbar-actions">
@@ -161,7 +161,7 @@ function StocksView() {
   const filtered = stocks.filter((item) => `${item.cuvee} ${item.vintage} ${item.location}`.toLowerCase().includes(query.toLowerCase()))
   return (
     <section>
-      <PanelTitle title="Stocks viticoles" subtitle="Jeu de données factice — cuvées, millésimes, quantités, emplacements et seuils." />
+      <PanelTitle title="NOD · Stocks" subtitle="Jeu de données factice — cuvées, millésimes, quantités, emplacements et seuils." />
       <label className="search-box">
         <Search size={17} />
         <input value={query} onChange={(event) => setQuery(event.target.value)} placeholder="Rechercher une cuvée, un chai..." />
@@ -343,8 +343,8 @@ function ChatPanel() {
     <aside className="chat-panel" aria-label="Conversation agent DBS">
       <div className="chat-head">
         <div>
-          <strong>Agent DBS</strong>
-          <span>Streaming OpenAI-compatible</span>
+          <strong>NOD Agent</strong>
+          <span>OpenAI-compatible stream</span>
         </div>
         <span className="live-dot">live</span>
       </div>
