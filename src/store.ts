@@ -24,12 +24,12 @@ type ConsoleState = {
 export const useConsoleStore = create<ConsoleState>((set) => ({
   role: 'employee',
   activeView: 'stocks',
-  theme: 'light',
+  theme: 'dark',
   messages: [
     {
       id: 'welcome',
       role: 'assistant',
-      content: 'Bonjour. Console agents DBS prête. Je peux aider sur stocks, documents et validations — aucune action engageante sans supervision.',
+      content: 'NOD en ligne. Console opérateur DBS prête : stocks, documents, validations. Aucune action engageante sans supervision humaine.',
     },
   ],
   validations,

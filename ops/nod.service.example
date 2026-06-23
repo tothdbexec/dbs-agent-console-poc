@@ -1,0 +1,24 @@
+[Unit]
+Description=NOD DBS Operator Console
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=dbc
+WorkingDirectory=/home/dbc/dbs-agent-console-poc
+Environment=NODE_ENV=production
+Environment=HOST=192.168.10.103
+Environment=PORT=8787
+Environment=USE_MOCK_HERMES=true
+EnvironmentFile=-/home/dbc/dbs-agent-console-poc/.env
+ExecStart=/usr/bin/npm run start
+Restart=on-failure
+RestartSec=5
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=full
+ProtectHome=false
+
+[Install]
+WantedBy=multi-user.target

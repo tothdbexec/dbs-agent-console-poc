@@ -1,15 +1,16 @@
 {
-  "name": "dbs-agent-console-poc",
+  "name": "nod-dbs-console",
   "private": true,
-  "version": "0.1.0",
+  "version": "0.2.0",
   "type": "module",
   "scripts": {
     "dev": "vite",
     "api": "node server.js",
-    "dev:all": "node server.js & vite --host 0.0.0.0",
+    "start": "node server.js",
+    "dev:all": "node server.js & vite --host 127.0.0.1",
     "build": "tsc -b && vite build",
     "lint": "eslint .",
-    "preview": "vite preview --host 0.0.0.0",
+    "preview": "vite preview --host 127.0.0.1",
     "smoke": "node smoke.mjs"
   },
   "dependencies": {
